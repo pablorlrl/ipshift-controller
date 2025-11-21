@@ -1,0 +1,8 @@
+{
+    "ip": "192.168.100.103",
+    "username": "user",
+    "private_key": "C:/conn-keys/key",
+    "new_ip": "192.168.100.100",
+    "ping_from": "192.168.100.100",
+    "ping_to": "192.168.100.120"
+}
